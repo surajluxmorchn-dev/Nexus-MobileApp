@@ -1,0 +1,192 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  flex: { flex: 1 },
+  safeArea: {
+    flex: 1,
+    backgroundColor: '#171A2F',
+  },
+  scrollContent: {
+    flexGrow: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: 20,
+    paddingVertical: 24,
+  },
+  card: {
+    width: '100%',
+    maxWidth: 390,
+    borderWidth: 2,
+    borderColor: '#5A75B8',
+    borderRadius: 28,
+    backgroundColor: '#202A50',
+    paddingHorizontal: 30,
+    paddingTop: 64,
+    paddingBottom: 28,
+  },
+  header: {
+    alignItems: 'flex-start',
+  },
+  title: {
+    color: '#FFFFFF',
+    fontSize: 24,
+    lineHeight: 32,
+    fontWeight: '800',
+  },
+  subtitle: {
+    color: '#D8DCEF',
+    fontSize: 15,
+    lineHeight: 22,
+    marginTop: 28,
+  },
+  form: {
+    marginTop: 32,
+  },
+  fieldGroup: {
+    marginBottom: 18,
+  },
+  label: {
+    color: '#FFFFFF',
+    fontSize: 15,
+    lineHeight: 20,
+    fontWeight: '700',
+    marginBottom: 9,
+  },
+  input: {
+    height: 46,
+    borderRadius: 9,
+    backgroundColor: '#303A64',
+    color: '#FFFFFF',
+    fontSize: 16,
+    paddingHorizontal: 16,
+  },
+  focusedInput: {
+    borderWidth: 2,
+    borderColor: '#6F88FF',
+  },
+  passwordContainer: {
+    height: 46,
+    borderRadius: 9,
+    backgroundColor: '#303A64',
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  passwordInput: {
+    flex: 1,
+    height: '100%',
+    color: '#FFFFFF',
+    fontSize: 16,
+    paddingHorizontal: 16,
+  },
+  eyeButton: {
+    width: 46,
+    height: 46,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  optionsRow: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+    marginTop: 2,
+  },
+  keepLoggedIn: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+  },
+  checkbox: {
+    width: 22,
+    height: 22,
+    borderRadius: 5,
+    backgroundColor: '#303A64',
+    borderWidth: 1,
+    borderColor: '#303A64',
+    marginRight: 10,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  checkboxChecked: {
+    backgroundColor: '#5667E8',
+    borderColor: '#5667E8',
+  },
+  checkmark: {
+    color: '#FFFFFF',
+    fontSize: 14,
+    fontWeight: '800',
+  },
+  keepText: {
+    color: '#D3D7E6',
+    fontSize: 15,
+    lineHeight: 20,
+  },
+  forgotText: {
+    color: '#6F78FF',
+    fontSize: 15,
+    lineHeight: 20,
+  },
+  loginButton: {
+    height: 56,
+    borderRadius: 9,
+    backgroundColor: '#5667E8',
+    alignItems: 'center',
+    justifyContent: 'center',
+    flexDirection: 'row',
+    marginTop: 26,
+  },
+  loginText: {
+    color: '#FFFFFF',
+    fontSize: 17,
+    fontWeight: '800',
+    marginRight: 9,
+  },
+  dividerRow: {
+    height: 66,
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  divider: {
+    flex: 1,
+    height: 1,
+    backgroundColor: '#455178',
+  },
+  dividerText: {
+    color: '#C9CEDD',
+    fontSize: 13,
+    fontWeight: '700',
+    marginHorizontal: 12,
+  },
+  googleButton: {
+    height: 50,
+    borderRadius: 9,
+    backgroundColor: '#303A64',
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  googleIcon: {
+    marginRight: 10,
+  },
+  googleText: {
+    color: '#FFFFFF',
+    fontSize: 15,
+    fontWeight: '700',
+  },
+  signupRow: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: 26,
+  },
+  signupPrompt: {
+    color: '#D3D7E6',
+    fontSize: 14,
+  },
+  signupLink: {
+    color: '#747EFF',
+    fontSize: 14,
+    fontWeight: '700',
+  },
+  pressed: {
+    opacity: 0.82,
+  },
+});
